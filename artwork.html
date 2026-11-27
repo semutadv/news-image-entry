@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World Today — Friday, 27 November 2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; }
+  body {
+    background: #f6f0df;
+    color: #171410;
+    font-family: "DejaVu Serif", Georgia, serif;
+    overflow: hidden;
+  }
+  .page { width: 1024px; height: 1024px; padding: 24px 38px 14px 38px; display: flex; flex-direction: column; }
+
+  /* ---------- top strip ---------- */
+  .strip {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12.5px; letter-spacing: 2.2px;
+    text-transform: uppercase; color: #4c463a;
+    border-bottom: 1.5px solid #171410; padding-bottom: 7px;
+  }
+  .strip b { color: #a02318; }
+
+  /* ---------- masthead ---------- */
+  .masthead { text-align: center; padding: 6px 0 2px 0; }
+  .masthead h1 {
+    font-size: 84px; font-weight: 900; letter-spacing: 1px; line-height: 0.98;
+    font-family: "DejaVu Serif", Georgia, serif; color: #14110c;
+  }
+  .masthead h1 .red { color: #a02318; }
+  .tagline {
+    font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; letter-spacing: 4.5px;
+    text-transform: uppercase; color: #4c463a; margin-top: 6px;
+  }
+  .dateline {
+    margin-top: 12px; background: #171410; color: #f6f0df;
+    font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15.5px; letter-spacing: 2.6px;
+    text-transform: uppercase; text-align: center; padding: 8px 0 7px 0;
+  }
+  .dateline .dot { color: #d8543f; }
+
+  /* ---------- lead story ---------- */
+  .lead { display: flex; gap: 26px; margin-top: 16px; }
+  .lead-visual { width: 428px; flex: none; }
+  .lead-visual .frame { border: 2.5px solid #171410; }
+  .caption {
+    font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12px; line-height: 1.45;
+    color: #4c463a; margin-top: 7px;
+  }
+  .caption b { color: #171410; }
+  .lead-text { flex: 1; }
+  .kicker {
+    font-family: "DejaVu Sans", Arial, sans-serif; font-weight: 700; font-size: 15px;
+    letter-spacing: 3px; color: #a02318; text-transform: uppercase;
+  }
+  .lead-text h2 {
+    font-size: 50px; line-height: 1.04; font-weight: 900; margin: 7px 0 9px 0; letter-spacing: 0.2px;
+  }
+  .deck { font-size: 18.5px; line-height: 1.36; font-style: italic; color: #2c2618; }
+  .deck b { color: #a02318; font-style: normal; }
+  .lead-body { font-size: 15px; line-height: 1.46; margin-top: 9px; color: #2c2618; }
+  .ticker {
+    margin-top: 12px; border-top: 2px solid #171410; border-bottom: 2px solid #171410;
+    font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13.5px; padding: 6px 2px;
+    display: flex; justify-content: space-between; letter-spacing: 0.4px;
+  }
+  .ticker b { color: #a02318; }
+
+  /* ---------- story grid ---------- */
+  .rule { border-top: 4px double #171410; margin: 14px 0 10px 0; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0 24px; flex: 1; }
+  .story { padding: 2px 0 6px 0; }
+  .story + .story { }
+  .story .sec {
+    font-family: "DejaVu Sans", Arial, sans-serif; font-weight: 700; font-size: 12.5px;
+    letter-spacing: 2.6px; color: #a02318; text-transform: uppercase;
+    border-top: 2.5px solid #171410; padding-top: 8px;
+  }
+  .story h3 { font-size: 21px; line-height: 1.15; font-weight: 900; margin: 4px 0 4px 0; }
+  .story p { font-size: 14px; line-height: 1.4; color: #2c2618; }
+  .story ul { list-style: none; font-size: 14px; line-height: 1.46; color: #2c2618; }
+  .story ul li::before { content: "▪ "; color: #a02318; font-weight: 700; }
+
+  /* ---------- footer ---------- */
+  .footer {
+    border-top: 1.5px solid #171410; padding-top: 8px;
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-family: "DejaVu Sans", Arial, sans-serif; font-size: 11.5px; letter-spacing: 1.6px;
+    text-transform: uppercase; color: #4c463a;
+  }
+  .footer b { color: #171410; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="strip">
+    <div>Vol. I &nbsp;·&nbsp; No. 332</div>
+    <div>Daily World Edition</div>
+    <div>Price: <b>One Glance</b></div>
+  </div>
+
+  <div class="masthead">
+    <h1>THE <span class="red">WORLD</span> TODAY</h1>
+    <div class="tagline">All the day’s news — on a single page</div>
+  </div>
+
+  <div class="dateline">Friday <span class="dot">●</span> 27 November 2026 <span class="dot">●</span> The day in one image</div>
+
+  <div class="lead">
+    <div class="lead-visual">
+      <div class="frame">
+        <svg width="424" height="292" viewBox="0 0 424 318" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <!-- sky -->
+          <rect x="0" y="0" width="424" height="212" fill="#20344d"/>
+          <rect x="0" y="0" width="424" height="212" fill="#2c4a68" opacity="0.45"/>
+          <!-- sun -->
+          <circle cx="330" cy="66" r="34" fill="#d8543f"/>
+          <circle cx="330" cy="66" r="46" fill="#d8543f" opacity="0.22"/>
+          <!-- drone silhouette -->
+          <g fill="#0d0f12">
+            <rect x="86" y="52" width="58" height="9" rx="4"/>
+            <rect x="106" y="42" width="18" height="12" rx="3"/>
+            <rect x="58" y="44" width="26" height="5" rx="2"/>
+            <rect x="146" y="44" width="26" height="5" rx="2"/>
+            <circle cx="62" cy="40" r="6"/><circle cx="168" cy="40" r="6"/>
+            <path d="M112 61 L118 78 L124 61 Z"/>
+          </g>
+          <!-- dashed flight path -->
+          <path d="M150 84 C 210 120, 250 150, 292 196" stroke="#d8543f" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+          <!-- land masses: the strait -->
+          <path d="M0 168 L118 168 L168 212 L0 212 Z" fill="#c8a86a"/>
+          <path d="M424 158 L318 158 L272 212 L424 212 Z" fill="#c8a86a"/>
+          <!-- sea -->
+          <rect x="0" y="212" width="424" height="106" fill="#122636"/>
+          <g stroke="#3f6d8e" stroke-width="3" stroke-linecap="round">
+            <path d="M28 244 h44"/><path d="M96 268 h58"/><path d="M286 252 h48"/>
+            <path d="M330 282 h58"/><path d="M36 292 h40"/><path d="M170 292 h52"/>
+          </g>
+          <!-- tanker -->
+          <g>
+            <path d="M138 236 L286 236 L268 258 L152 258 Z" fill="#0d0f12"/>
+            <rect x="196" y="216" width="34" height="20" fill="#0d0f12"/>
+            <rect x="238" y="224" width="30" height="12" fill="#0d0f12"/>
+            <rect x="150" y="226" width="40" height="10" fill="#0d0f12"/>
+            <!-- flame + smoke -->
+            <path d="M252 224 C 244 206, 262 200, 256 184 C 270 196, 274 210, 266 224 Z" fill="#d8543f"/>
+            <path d="M258 210 C 254 200, 264 196, 261 186 C 269 194, 270 204, 265 212 Z" fill="#e8a13c"/>
+            <path d="M262 182 C 258 162, 276 156, 272 138 C 284 152, 286 168, 276 182 Z" fill="#5a6672" opacity="0.8"/>
+          </g>
+          <!-- strait label -->
+          <text x="212" y="200" text-anchor="middle" font-family="DejaVu Sans, Arial" font-size="13" letter-spacing="3" fill="#f6f0df">STRAIT OF HORMUZ</text>
+        </svg>
+      </div>
+      <div class="caption"><b>The Gulf, on edge.</b> A tanker burns in the Strait of Hormuz — the chokepoint for a fifth of the world’s oil — as the region’s shadow war spills into the open.</div>
+    </div>
+
+    <div class="lead-text">
+      <div class="kicker">Gulf Crisis · Kuwait</div>
+      <h2>Drone Strike Kills Two Italians in Kuwait</h2>
+      <div class="deck">Tehran is blamed — and denies it — as tankers hit mines off Hormuz and oil jumps to <b>$96.57</b>.</div>
+      <div class="lead-body">Two Italian defence technicians died when drones struck a Kuwaiti air-defence site. Rome blamed Iranian-made drones; Tehran denied any role. Iran then said two tankers had struck mines in the strait, and Brent crude rose for a third day.</div>
+      <div class="ticker"><span>BRENT CRUDE <b>$96.57 ▲</b></span><span>TANKERS HIT <b>2</b></span><span>IRAN <b>DENIES</b></span></div>
+    </div>
+  </div>
+
+  <div class="rule"></div>
+
+  <div class="grid">
+    <div class="story">
+      <div class="sec">Diplomacy</div>
+      <h3>Trump to Putin: Pull Back Across Europe</h3>
+      <p>He says he pressed Putin to end aggression “throughout Europe”, calling the Ukraine war “a total bloodbath”.</p>
+    </div>
+    <div class="story">
+      <div class="sec">Europe</div>
+      <h3>EU Summit Breaks Up Early</h3>
+      <p>Leaders leave Brussels without the €45&nbsp;billion Ukraine loan — Kyiv’s money fight is pushed to December.</p>
+    </div>
+    <div class="story">
+      <div class="sec">Health</div>
+      <h3>Congo Ebola Passes 12,000 Cases</h3>
+      <p>With 5,904 dead, fighting forces aid teams to pull back from the front line of Africa’s worsening outbreak.</p>
+    </div>
+    <div class="story">
+      <div class="sec">Trade</div>
+      <h3>Tariff Fight Goes Global</h3>
+      <p>US partners reject Washington’s case for new duties on 14 economies — together half of world output.</p>
+    </div>
+    <div class="story">
+      <div class="sec">Britain</div>
+      <h3>Migration Falls to 30-Year Low</h3>
+      <p>Net migration: 77,000 — lowest since 1997, down from 944,000 in 2023.</p>
+    </div>
+    <div class="story">
+      <div class="sec">In Brief</div>
+      <ul>
+        <li>North Korea halts military aid to Russia</li>
+        <li>De Cos picked as next ECB president</li>
+        <li>Gaza: Hamas weighs reply to strikes</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div><b>The World Today</b> · One page, one day, the whole planet</div>
+    <div>Compiled from the day’s wire reports · 27.11.2026</div>
+  </div>
+
+</div>
+</body>
+</html>
